@@ -1,0 +1,5 @@
+{
+  "name": "Voxel Fighters",
+  "description": "A 3D Voxel-based vertical shooter with component destruction, shop system, and equipment management.",
+  "requestFramePermissions": []
+}
